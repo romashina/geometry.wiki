@@ -1,0 +1,24 @@
+# Состояние интерфейса и вкладки (меняется постоянно)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/indexeddb/
+
+# Локальная корзина Obsidian
+.trash/
+
+# Файлы с паролями, ключами и переменными окружения
+*.env
+*.pem
+*.key
+credentials.*
+secrets.*
+passwords.*
+
+# Конфигурации плагинов (часто содержат API-ключи и токены)
+.obsidian/plugins/**/data.json
+
+# Системный мусор OS
+.DS_Store
+Thumbs.db
+desktop.ini
